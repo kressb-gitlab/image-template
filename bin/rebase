@@ -1,0 +1,2 @@
+#!/usr/bin/env bash
+sudo rpm-ostree rebase ostree-unverified-image:containers-storage:localhost/bazzite-husky@$(sudo podman images --no-trunc --format "{{.Digest}}" localhost/bazzite-husky:latest)
